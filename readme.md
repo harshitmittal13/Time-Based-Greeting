@@ -15,6 +15,7 @@ A simple Python script that displays the current system time and greets the user
 
 ## 🚀 How to Run
 
+```
 # Clone the repository
 git clone https://github.com/harshitmittal13/Time-Based-Greeting.git
 
@@ -23,6 +24,7 @@ cd Time-Based-Greeting
 
 # Run the file
 python time_based_greeting.py
+```
 
 ## 🖥️ Usage
 
