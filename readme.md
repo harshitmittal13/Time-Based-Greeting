@@ -22,7 +22,7 @@ git clone https://github.com/harshitmittal13/Time-Based-Greeting.git
 cd Time-Based-Greeting
 
 # Run the file
-python greeting.py
+python time_based_greeting.py
 
 ## 🖥️ Usage
 
